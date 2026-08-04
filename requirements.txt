@@ -1,0 +1,8 @@
+beautifulsoup4==4.15.0
+customtkinter==5.2.2
+flake8==7.3.0
+httpx==0.28.1
+mcp==1.27.2
+playwright==1.60.0
+playwright-stealth==2.0.3
+pydantic==2.13.4
